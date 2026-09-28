@@ -4,7 +4,7 @@
 
 |---------+--------------------------------------------------------------|
 | source  | git:https://github.com/andy128k/cl-gobject-introspection.git |
-| commit  | 4908a84                                                      |
+| commit  | 845c1e2                                                      |
 | systems | cl-gobject-introspection                                     |
 |---------+--------------------------------------------------------------|
   
